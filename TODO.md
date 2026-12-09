@@ -77,3 +77,4 @@
 - **402 and 403** set the status but do not block the next send: smsmode
   decides, and a credit top-up needs no action in Gladys.
 - **Test numbers in the docs** are fictional (06 12 34 56 78 style).
+- Logo (2026-12-09): permitted. Official logo from the header of https://www.smsmode.com (inline SVG, colours kept: the two CSS fills copied into the file); https://www.smsmode.com/mentions-legales/ only has a general copyright clause, no logo rule. Publisher Calade Technologies read there.

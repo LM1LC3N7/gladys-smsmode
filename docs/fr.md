@@ -139,3 +139,5 @@ illisibles, `/data` illisible ou trop lent, `/data` non écrit.
   pris le SMS, pas qu'il est arrivé.
 - La vérification du crédit lit la première organisation de la clé ; une clé au rôle restreint peut ne
   pas y avoir droit (le bouton dit alors seulement que la clé est acceptée).
+
+smsmode et son logo sont des marques de Calade Technologies. Cette intégration est non officielle, sans lien avec Calade Technologies ni approuvée par Calade Technologies.

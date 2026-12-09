@@ -133,3 +133,5 @@ read yet (new try after 5 s, 10 s, 30 s, 1 min, then every 5 min), unreadable de
   not that it arrived.
 - The credit check reads the first organisation of the key; a key with a restricted role may not be
   allowed to (the button then only says the key is accepted).
+
+smsmode and its logo are trademarks of Calade Technologies. This integration is unofficial and is not affiliated with, endorsed or sponsored by Calade Technologies.
